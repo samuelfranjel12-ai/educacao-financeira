@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprenda Educação Financeira</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f5f7fa;color:#17202a}
+header{padding:70px 7%;background:linear-gradient(135deg,#17202a,#34495e);color:white}
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:70px}nav strong{font-size:20px}
+.hero{max-width:800px}.tag{background:#ffffff22;padding:8px 14px;border-radius:30px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.05;margin:20px 0}
+.hero p{font-size:20px;line-height:1.5}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;background:white;color:#17202a;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{max-width:1050px;margin:auto;padding:70px 7%}h2{font-size:36px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;border-radius:18px;padding:25px;box-shadow:0 8px 25px #00000010}.emoji{font-size:38px}
+.formbox{max-width:650px;margin:auto;background:white;padding:30px;border-radius:20px;box-shadow:0 10px 30px #00000012}
+label{display:block;font-weight:bold;margin:15px 0 7px}input{width:100%;padding:13px;border:1px solid #ccd2d8;border-radius:10px;font-size:16px}
+.formbox .btn{background:#17202a;color:white;width:100%;margin-top:20px}
+.notice{font-size:13px;color:#667;line-height:1.5;margin-top:15px}
+#mensagem{display:none;padding:15px;margin-top:18px;border-radius:10px;background:#eef3f7}
+footer{text-align:center;padding:30px;background:#17202a;color:white}
+</style>
+</head>
+<body>
+
+<header>
+<nav><strong>💰 Educação Financeira</strong><span>Curso online</span></nav>
+<div class="hero">
+<span class="tag">Aprenda a cuidar melhor do seu dinheiro</span>
+<h1>Seu dinheiro. Suas escolhas. Seu futuro.</h1>
+<p>Uma página de apresentação para um curso de educação financeira, com conteúdos simples e práticos.</p>
+<a class="btn" href="#cadastro">Quero me cadastrar ↓</a>
+</div>
+</header>
+
+<section>
+<h2>📚 O que você vai aprender</h2>
+<div class="grid">
+<div class="card"><div class="emoji">💸</div><h3>Organização</h3><p>Entenda como acompanhar entradas e gastos.</p></div>
+<div class="card"><div class="emoji">🎯</div><h3>Metas</h3><p>Aprenda a definir objetivos financeiros realistas.</p></div>
+<div class="card"><div class="emoji">🧠</div><h3>Consumo consciente</h3><p>Entenda como evitar decisões impulsivas.</p></div>
+<div class="card"><div class="emoji">📊</div><h3>Planejamento</h3><p>Conheça formas simples de planejar seu dinheiro.</p></div>
+</div>
+</section>
+
+<section id="cadastro">
+<h2>📝 Faça seu cadastro</h2>
+<div class="formbox">
+<form id="cadastroForm">
+<label for="nome">Nome</label>
+<input id="nome" name="nome" type="text" required placeholder="Seu nome">
+
+<label for="email">E-mail</label>
+<input id="email" name="email" type="email" required placeholder="seuemail@exemplo.com">
+
+<label for="senha">Crie uma senha</label>
+<input id="senha" name="senha" type="password" required minlength="6" placeholder="Mínimo de 6 caracteres">
+
+<button class="btn" type="submit">Continuar</button>
+</form>
+<div id="mensagem">Cadastro demonstrativo enviado! Para usar cadastro real, é necessário conectar este formulário a um serviço seguro de autenticação e banco de dados.</div>
+<p class="notice">Este protótipo não coleta nem processa pagamentos reais e não pede dados de cartão. Se o usuário for menor de idade, compras e inscrições pagas devem ser feitas com a participação e autorização de um responsável.</p>
+</div>
+</section>
+
+<section>
+<h2>💳 Próxima etapa</h2>
+<div class="card">
+<p>Quando o curso estiver pronto, esta área pode levar para uma página de pagamento segura. Não coloque dados de cartão diretamente neste site: use um provedor de pagamento confiável.</p>
+</div>
+</section>
+
+<footer>Educação financeira • Protótipo escolar 💰</footer>
+
+<script>
+document.getElementById("cadastroForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  document.getElementById("mensagem").style.display="block";
+  this.reset();
+});
+</script>
+</body>
+</html>
